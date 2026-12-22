@@ -1,0 +1,3 @@
+Dataset,Observable,Samples,ERD,EPC,Peak_Bias_Delta,Mean_Bias_Delta
+FM_Global_Rack_2x6x3,K11p2_Activated_Heads,41,1.00000,0.00000,0.00000,0.00000
+Water_Suppression_Bench,SS304_400C_QuenchFrontZ_m,41,0.11365,0.99573,1.00000,0.91682
